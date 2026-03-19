@@ -1,0 +1,5 @@
+{
+  "name": "IELTS Mastery Test",
+  "description": "A comprehensive IELTS practice test application with fullscreen monitoring and Telegram reporting.",
+  "requestFramePermissions": []
+}
